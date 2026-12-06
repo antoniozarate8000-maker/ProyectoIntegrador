@@ -176,9 +176,7 @@ que caminar conglomerados cada vez más largos.
 
 ## Autor
 
-- **Victor Ruiz Ruiz** 
-- **Vann Lucca Mata Hernandez**  
-- **Marco Anonio Pavia Flores** 
+- Luis Antonio Zárate Romero
 - Instituto Tecnológico Superior de Xalapa
 - Ingeniería en Sistemas Computacionales
 - Estructura de Datos (AED-1026)
